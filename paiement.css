@@ -1,0 +1,73 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 10px;
+
+    background: rgba(211, 233, 231, 0.6); /* transparent */
+    backdrop-filter: blur(10px);
+
+    position: fixed;
+    width: 1350px;
+    top: 0;
+    left: 0;
+}
+.nav {
+    display: flex;
+    gap: 15px;
+}
+
+.nav a:hover{
+    color: white;
+    text-decoration: underline;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #f1f1f1;
+}
+body{
+    background-image:url(image6.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+form{
+    background-color: rgba(15, 60, 97, 0.342);
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px gray;
+}
+label{
+    text-decoration: underline black;
+    color: rgb(250, 250, 250);
+}
+input{
+    width: 90%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+button{
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #084298;
+    transform: scale(1.05);
+}

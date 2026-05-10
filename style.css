@@ -1,0 +1,130 @@
+input, select {
+    padding: 7px;
+    margin: 7px;
+    width: 200px;
+}* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image:  url(background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    color: #0ad603;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+p {
+    color: #f10000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+    form {
+    background: rgba(255, 255, 255, 0.15); /* effet transparent */
+    backdrop-filter: blur(15px); /* effet flou (glassmorphism) */
+    -webkit-backdrop-filter: blur(15px);
+
+    padding: 40px;
+    border-radius: 20px;
+
+    width: 100%;
+    max-width: 420px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #11105f;
+}
+
+input, select {
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.indicatif-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+@media screen and (max-width: 500px) {
+    form {
+        padding: 20px;
+    }
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 10px;
+
+    background: rgba(211, 233, 231, 0.6); /* transparent */
+    backdrop-filter: blur(10px);
+
+    position: fixed;
+    width: 1370px;
+    top: 0;
+    left: 0;
+}
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #00c6ff;
+}

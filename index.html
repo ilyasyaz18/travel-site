@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up To Travel | ILYAS_YAZRHI_MOUNIR</title>
+    <link rel="stylesheet" href="style.css">
+    <header class="header">
+        <div class="logo">MySite</div>
+
+    <nav class="nav">
+        <a href="acceuil.html" class="signup-btn">🏡 Home</a>
+        <a href="about.html">📖 About</a>
+        <a href="contact.html">📞 Contact</a>
+        <a href="voyage.html"> 🚗 Voyage</a>
+    </nav>
+</header>
+</head>
+<body>
+    <form id="monForm">
+        <h1>Sign Up</h1>
+        <p style="font-family: Arial, Helvetica, sans-serif;text-align: center;">
+            Please fill out the form below to create an account.
+        </p>
+        <br>
+
+        <div style="display: flex; justify-content: center; align-items: center; flex-direction: column;">
+            <label for="nom"><u>Name</u></label><br>
+            <input type="text" id="nom" placeholder="name">
+        </div>
+
+        <div style="display: flex; justify-content: center; align-items: center; flex-direction: column;">
+            <label for="email"><u>Email</u></label><br>
+            <input type="email" id="email" placeholder="Email.@gmail.com">
+        </div>
+
+        <div style="display: flex; justify-content: center; align-items: center; flex-direction: column;">
+            <label for="birthday"><u>Birthday/Date de naissance</u></label><br>
+            <input type="date" id="birthday" placeholder="Birthday">
+        </div>
+
+        <div style="display: flex; justify-content: center; align-items: center; flex-direction: column;">
+            <label for="choice"><u>Country/Pays</u></label>
+            <select id="choice" name="choice">
+                <option value="maroc">Morroco</option>
+                <option value="canada">Canada</option>
+                <option value="allemagne">Allemand</option>
+                <option value="emirats">Emirate</option>
+                <option value="italie">Italie</option>
+                <option value="us">US</option>
+                <option value="russie">RUSSIE</option>
+                <option value="espagne">Espagne</option>
+            </select>
+        </div>
+
+        
+
+            <!-- Ligne pour le numéro de téléphone -->
+            
+                <label for="tel">
+                    <div style="display: flex; flex-direction: column; align-items: center;">
+                <div style="display: flex; flex-direction: column; align-items: center;">
+                <label for="indicatif"><u>Indicatif</u></label>
+                <select id="indicatif">
+                    <option value="+212">+212</option>
+                    <option value="+1">+1</option>
+                    <option value="+49">+49</option>
+                    <option value="+971">+971</option>
+                    <option value="+39">+39</option>
+                    <option value="+7">+7</option>
+                    <option value="+34">+34</option>
+                </select>
+            </div>
+                    <u>Numéro de téléphone</u></label>
+                <input type="tel" id="tel" placeholder="Entrez votre numéro">
+            </div>
+        </div>
+
+        <br>
+        <div style="text-align: center; margin-top: 10px;">
+            <input type="submit" value="Envoyer">
+        </div>
+    </form>
+<script>
+    const indicatif = document.getElementById("indicatif");
+    const tel = document.getElementById("tel");
+
+    indicatif.addEventListener("change", function() {
+        tel.value = indicatif.value + " ";
+        tel.focus(); // met le curseur après l'indicatif
+    });
+</script>
+    </body>
+</html>
